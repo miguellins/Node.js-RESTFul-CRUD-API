@@ -1,0 +1,28 @@
+{
+  "name": "Node.js RESTFul CRUD API",
+  "version": "1.0.0",
+  "description": "A secure and scalable CRUD API built with Node.js, Express, and MongoDB (Mongoose).",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Miguel Lins",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.10.1",
+    "nodemon": "^3.1.10",
+    "utils": "^0.3.1",
+    "validator": "^13.15.15"
+  }
+}
