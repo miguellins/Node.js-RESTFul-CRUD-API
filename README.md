@@ -22,10 +22,10 @@ A secure and scalable **CRUD API** built with **Node.js**, **Express**, and **Mo
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/node-crud-api.git
+git clone https://github.com/miguellins/Node.js-RESTFul-CRUD-API.git
 
 # 2. Navigate to the folder
-cd node-crud-api
+cd Node.js-RESTFul-CRUD-API
 
 # 3. Install dependencies
 npm install
